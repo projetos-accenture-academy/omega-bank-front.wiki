@@ -1,0 +1,1 @@
+Detalhamento do que foi utilizado para desenvolvimento
