@@ -5,4 +5,4 @@
 - TypeScript
 
 ## Produção
-- Netlify (
+- Netlify 
